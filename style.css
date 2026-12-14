@@ -1,1 +1,63 @@
 
+body{
+    background-image: url('img/image 2.png');
+    background-size: cover;
+    opacity: 0.8;
+}
+
+.header {
+    display: flex;
+    margin-top: 50px;
+    margin-left: 350px;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    margin-left: 50px;
+    font-size: 20px;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+button{
+    margin-left: 100px;
+    width: 100px;
+    height: 50px;
+    background-color: aquamarine;
+    font-size: 20px;
+}
+.logo {
+margin-top: -20px;
+}
+
+.sliki {
+    display: flex;
+    gap: 20px;
+    margin-left: 350px;
+    gap: 150px;
+    margin-top: 50px;
+    
+}
+/* /167/115 */
+
+.slika {
+    width: 167px;
+    height: 300px;
+    border: 1px solid black;
+}
+
+.footer{
+    width: 800px;
+    margin: 300px auto;
+    background-color: aliceblue;
+}
+.ikoni {
+    display: block;
+    margin: 20px;
+}
